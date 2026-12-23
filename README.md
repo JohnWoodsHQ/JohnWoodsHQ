@@ -1,16 +1,20 @@
-## Hi there 👋
+# Greetings, I'm JohnWoodsHQ
 
-<!--
-**JohnWoodsHQ/JohnWoodsHQ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security researcher · Portuguese native, Romanian speaker
 
-Here are some ideas to get you started:
+> Weekend hacker. | Freelance developer | Java & Kotlin | Arabic & Serbian | manga
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Enjoys self-hosting. Always up for a good book recommendation.
+
+**What are you interested in?**
+Mostly testing, developer tooling and Python.
+
+**What do you do?**
+I'm a security researcher. Keep it simple. Based in Vienna Austria.
+
+**What do you work with?**
+JavaScript & React, Zig, JavaScript & Node.js, PHP, HTML & CSS, Rust & WebAssembly, Rust.
+
+**What are you working on right now?**
+Building a bot for personal use; Exploring performance.
